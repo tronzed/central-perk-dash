@@ -51,3 +51,12 @@ x add diffrent icon in sidebar for menu
 x Feedback text limit in dashboard home 
 
 - Add loader
+
+_____________
+
+
+- Staff Management (Manage restaurant employees,Employees, roles and permissions)
+
+- Settings Pages (Restaurant profile and configuration)
+
+- dont show the login section in main site as frontpage

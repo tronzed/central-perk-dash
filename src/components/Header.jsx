@@ -1,7 +1,7 @@
 import { onAuthStateChanged, signOut } from "firebase/auth";
 import { auth } from '../firebase';
 import { useEffect, useState } from "react";
-import { useNavigate } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 
 export default function Header() {
 
@@ -331,9 +331,9 @@ export default function Header() {
                             <a href="features-profile.html" className="dropdown-item has-icon hide_me">
                                 <i className="far fa-user" /> Profile
                             </a>
-                            <a href="features-settings.html" className="dropdown-item has-icon hide_me">
+                            <Link to="settings" className="dropdown-item has-icon">
                                 <i className="fas fa-cog" /> Settings
-                            </a>
+                            </Link>
                             <div className="dropdown-divider" />
                             <button onClick={logOut} className="dropdown-item has-icon text-danger">
                                 <i className="fas fa-sign-out-alt hide_me" /> Logout

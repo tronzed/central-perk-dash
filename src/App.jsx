@@ -17,6 +17,7 @@ import ViewOrder from './pages/order/ViewOrder';
 import { ToastContainer } from 'react-toastify';
 import Login from './pages/authbox/Login';
 import SignUp from './pages/authbox/SignUp';
+import Settings from './pages/settings';
 
 function AppLayout() {
   const location = useLocation();
@@ -44,7 +45,7 @@ function AppLayout() {
           <Route path="/view-booking/:id" element={<ViewBooking />} />
           <Route path="/add-menu" element={<AddMenu />} />
           <Route path="/edit-menu/:id" element={<EditMenu />} />
-
+          <Route path="/settings" element={<Settings />} />
           <Route path="/login" element={<Login />} />
           <Route path="/sign-up" element={<SignUp />} />
         </Routes>
