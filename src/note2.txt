@@ -59,4 +59,4 @@ _____________
 
 - Settings Pages (Restaurant profile and configuration)
 
-- dont show the login section in main site as frontpage
+- dont show the login section in main site as front-page

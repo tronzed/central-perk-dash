@@ -287,3 +287,31 @@ export const getFeedback = async () => {
 
 // get feedback end
 
+
+// -------------- Settings -------------- 
+
+
+export const addRestaurantDetails = async (val) => {
+
+    const data = val;
+
+    try {
+
+        const res = await fetch(firebaseURL + 'settings.json', {
+            method: "PUT",
+            headers: { 'Content-type': 'application/json' },
+            body: JSON.stringify(data)
+        })
+
+        if (!res.ok) {
+            throw new Error('unable to add detail');
+        }
+        return true;
+
+    } catch (error) {
+        console.error(error)
+        return false;
+    }
+
+
+}

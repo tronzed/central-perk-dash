@@ -50,14 +50,12 @@ export default function AddMenu() {
 
             }
 
-
             const data = { name, type, desc, price, status, imgUrl, feature };
 
             await addMenu(data);
             toast.success('Great success!');
 
             setShowLoader(false);
-
             nav('/menu');
 
         }
@@ -65,7 +63,6 @@ export default function AddMenu() {
             toast.error('having troble adding item');
             console.error(error);
         }
-
     }
 
 
